@@ -1,10 +1,8 @@
-# Shcottisms 
+# Introduction to Shcottisms
 
 Shcottisms is a short bash script which when executed echoes a random Scottism. 
 
-Shcottisms has been changed from Scottisms by Scott Duncan, which are licensed under a Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License.
-
-## Installation
+## Installation & Usage
 
 Clone the repo:
 ```bash
@@ -23,3 +21,6 @@ On Startup:
 ```bash
 cat auto-shcottisms.sh >> ~/.bashrc 
 ```
+## License
+
+The word "Shcottisms" is an adaptation of Scottisms by Scott Duncan, which are licensed under a Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License.
